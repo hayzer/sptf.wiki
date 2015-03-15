@@ -17,12 +17,13 @@ sptf/
 
 ... where:
 
-|`bin/`      |-| the "binary" test cases                                |
-|:-----------|:|:-------------------------------------------------------|
-|`config/`   |-|directory for all configuration files used by the tests.|
-|`lib/`      |-|the testing code.                                       |
-|`scenarios/`|-|scenarios metadata.                                     |
-|`tests/`    |-|test cases metdata.                                     |
+| dir        | purpose                                                 |
+|:-----------|:--------------------------------------------------------|
+|`bin/`      | the "binary" test cases                                 |
+|`config/`   | directory for all configuration files used by the tests.|
+|`lib/`      | the testing code.                                       |
+|`scenarios/`| scenarios metadata.                                     |
+|`tests/`    | test cases metdata.                                     |
 
 
 ---

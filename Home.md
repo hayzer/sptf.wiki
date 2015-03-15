@@ -1,8 +1,6 @@
-Welcome to the sptf wiki!
-=========================
+## Welcome to the sptf wiki!
 
-Latest news: Hopefully I will get back into this one day
---------------------------------------------------------
+#### Latest news: Hopefully I will get back into this one day
 
 [Why?](https://github.com/hayzer/sptf/wiki/why_sptf)
 
