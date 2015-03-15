@@ -1,3 +1,3 @@
 Welcome to the sptf wiki!
 
-[Environment](hayzer/sptf/wiki/environment)
+[Environment](https://github.com/hayzer/sptf/wiki/environment)
