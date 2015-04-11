@@ -21,15 +21,22 @@ testing.  For that purpose it must be almost completely rewritten.
                      |                      |
                      |                      | 
     [custom client] -+--+ [ sptf manager ] -+----+ [ sptf executor ]
-                     |                      |
-                     |                      |
+                     |          +           |
+                     |      [ mongo ]       |
                      |                      | 
-    [sptf ui] +-----+                       +----+ [ sptf executor ]
+    [sptf ui] +-----+                       +----+ [ custom sptf executor ]
 ```
 
   * in this concept we can execute tests asynchronously without the complexity
     of asynchronous code in the test itself
+  * another advantage is that spft executors and be written in any language,
+    it's just REST service
 
+## TBD
+
+1. Define JSON message format for client - manager communication
+2. Define JSON message format for manager - executor communication
+3. Dockerize testing environment
 
 ---
 
