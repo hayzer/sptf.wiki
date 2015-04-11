@@ -20,11 +20,11 @@ testing.  For that purpose it must be almost completely rewritten.
                      |                      |
                      |                      |
                      |                      | 
-    [custom client] -+--+ [ sptf manager ] -+----+ [ sptf executor ]
+    [sptf ui] +------+--+ [ sptf manager ] -+----+ [ sptf executor ]
                      |          +           |
                      |      [ mongo ]       |
                      |                      | 
-    [sptf ui] +-----+                       +----+ [ custom sptf executor ]
+    [custom client] -+                      +----+ [ custom sptf executor ]
 ```
 
   * in this concept we can execute tests asynchronously without the complexity
@@ -45,7 +45,7 @@ testing.  For that purpose it must be almost completely rewritten.
  
 ```
  # spft commit -m 'my latest test case'
- # sptf push                                        // metadata of the test code goes to manager
+ # sptf push // metadata of the test code goes to manager
  # sptf delegate --last-commit --to sptf_executor_1 // test code goes to executor
 ```
 
