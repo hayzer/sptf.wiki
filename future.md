@@ -46,10 +46,18 @@ testing.  For that purpose it must be almost completely rewritten.
 ```
  # spft commit -m 'my latest test case'
  # sptf push
- # sptf delegate -t sptf_executor_agent
+ # sptf delegate -t sptf_executor_1
 ```
 
-6. Dockerize testing environment
+6. Dockerize manager and executors
+
+```
+ # docker run -d -p 8080:8080 --name manager sptf_manager
+ # docker run -d --name executor_1 sptf_executor_1
+ # docker run -d --name executor_2 sptf_executor_1
+```
+  * manager and executors communicates internally on port 8081
+  * clients and manager communicates on external port 8080
 
 ---
 
