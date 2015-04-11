@@ -1,11 +1,45 @@
 Short list of features I plan to add to SPTF
 
+# Latest!
+I start to think about bringing this framework back to life. To be more
+precise, to build new framework using this old concept of information driven
+testing.  For that purpose it must be almost completely rewritten.
+
+## New ideas:
+
+1. Framework as a service
+  * central REST service + Mongo, to mangage and distribute execution of the
+    tests
+  * upon request, central service will delegate the tests to be execute on
+    given execute service
+  * central service should be able to delegate the code of that test for future
+    execution
+
+
+    [spft cli] +-----+                      +----+ [ sptf executor ]
+                     |                      |
+                     |                      |
+                     |                      | 
+    [custom client] -+--+ [ sptf manager ] -+----+ [ sptf executor ]
+                     |                      |
+                     |                      |
+                     |                      | 
+    [sptf ui] +-----+                       +----+ [ sptf executor ]
+
+
+  * in this concept we can execute tests asynchronously without the complexity
+    of asynchronous code in the test itself
+
+
+---
+
+## Old ideas
+
   * Support for Win32
   * Support for class + method execution style in other languages (Ruby, Python, etc).
   * Replace metadata format (YAML) with other format. Probably using Config:Std (?).
   * Split more code into subroutines. One day SPTF will became a class maybe.
-  * Split current help into short help and more verbose man.
-  * Method parameters within metadata should be any data structure and not only array (damn!).
+  * Split current help into short help and more verbose man.  * Method parameters within metadata should be any data structure and not only array (damn!).
   * **Plugin capability**. Load dynamically module to do something with the executed test<br>entity (case,scenario,test result) or maybe some other stuff as well. Thus all fancy presentation and execution methods may use CPAN modules but the core (basic usage) still will be clean of them.<br>
 <ul><li>Database to archive test results. (I'm not sure about this now).<br>
 </li><li>'quiet' option for the test session. No test results goes to the output. Only return code.<br>
