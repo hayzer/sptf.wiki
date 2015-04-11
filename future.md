@@ -15,7 +15,7 @@ testing.  For that purpose it must be almost completely rewritten.
   * central service should be able to delegate the code of that test for future
     execution
 
-
+```
     [spft cli] +-----+                      +----+ [ sptf executor ]
                      |                      |
                      |                      |
@@ -25,7 +25,7 @@ testing.  For that purpose it must be almost completely rewritten.
                      |                      |
                      |                      | 
     [sptf ui] +-----+                       +----+ [ sptf executor ]
-
+```
 
   * in this concept we can execute tests asynchronously without the complexity
     of asynchronous code in the test itself
