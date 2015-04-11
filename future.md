@@ -39,14 +39,14 @@ testing.  For that purpose it must be almost completely rewritten.
 3. All the old ideas of client capablities can be implemented easily with Mongo.
 4. Using metadata instead of introspection on executor side to manage and run
    the tests.
-5. Maybe git to manage the testing code:
+5. Maybe use git to manage the testing code:
   * create code on client side and push it to the manager and delegate to
     executor
  
 ```
  # spft commit -m 'my latest test case'
- # sptf push
- # sptf delegate -t sptf_executor_1
+ # sptf push                                        // metadata of the test code goes to manager
+ # sptf delegate --last-commit --to sptf_executor_1 // test code goes to executor
 ```
 
 6. Dockerize manager and executors
