@@ -36,7 +36,10 @@ testing.  For that purpose it must be almost completely rewritten.
 
 1. Define JSON message format for client - manager communication
 2. Define JSON message format for manager - executor communication
-3. Dockerize testing environment
+3. All the old ideas of client capablities can be implemented easily with Mongo.
+4. Using metadata instead of introspection on executor side to manage and run
+   the tests.
+5. Dockerize testing environment
 
 ---
 
